@@ -1,0 +1,13 @@
+{
+  "schema": "phidesign.brief.v1",
+  "objective": "poster",
+  "width": 780,
+  "height": 960,
+  "margin": 0.075,
+  "gap": 0.018,
+  "contrast": 5.5,
+  "hue": 0.56,
+  "warmth": 0.27,
+  "balance": 0.58,
+  "seed": 369
+}

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ΦDesigner Observatory</title>
+  <link rel="stylesheet" href="/studio.css">
+  <script src="/studio.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="identity"><span class="mark" aria-hidden="true">Φ</span><div><strong>ΦDesigner</strong><span>Observatory</span></div></div>
+    <p id="runtime">Loading checkpoint…</p>
+  </header>
+  <main>
+    <aside class="controls surface">
+      <h1>Design brief</h1>
+      <form id="brief">
+        <label>Objective<select name="objective" required></select></label>
+        <fieldset class="duo">
+          <legend>Canvas</legend>
+          <label>Width (px)<input name="width" type="number" min="240" max="2400" value="780" required></label>
+          <label>Height (px)<input name="height" type="number" min="240" max="2400" value="960" required></label>
+        </fieldset>
+        <fieldset class="duo">
+          <legend>Constraints</legend>
+          <label>Margin<input name="margin" type="number" min=".025" max=".16" step=".005" value=".075" required></label>
+          <label>Gap<input name="gap" type="number" min=".008" max=".04" step=".001" value=".018" required></label>
+          <label>Text contrast<input name="contrast" type="number" min="4.5" max="7" step=".1" value="5.5" required></label>
+        </fieldset>
+        <fieldset>
+          <legend>Style</legend>
+          <label>Hue<input name="hue" type="range" min="0" max="1" step=".01" value=".56"></label>
+          <label>Lightness<input name="warmth" type="range" min="0" max="1" step=".01" value=".27"></label>
+          <label>Balance<input name="balance" type="range" min="0" max="1" step=".01" value=".58"></label>
+        </fieldset>
+        <label>Variation seed<input name="seed" type="number" min="0" max="2147483647" value="369" required></label>
+        <button id="generate" type="submit" class="primary" disabled>Generate design</button>
+        <button id="next" type="button" disabled>Next variation</button>
+      </form>
+    </aside>
+    <section class="workspace" aria-label="Composition workspace">
+      <div class="workhead">
+        <div><h2>Composition</h2><p id="status" aria-live="polite">Starting local inference…</p></div>
+        <div class="actions"><button id="json" disabled>Export JSON</button><button id="svg" disabled>Export SVG</button></div>
+      </div>
+      <div class="frames">
+        <figure><figcaption>Initial</figcaption><img id="initial" alt="Initial model composition" hidden></figure>
+        <figure><figcaption>Refined</figcaption><img id="refined" alt="Refined composition" hidden></figure>
+      </div>
+      <section class="inspection surface" aria-labelledby="inspect-heading">
+        <div class="inspect-head"><h2 id="inspect-heading">Inspection</h2>
+          <label>Inspect<select id="selection"><option value="refined">Refined</option><option value="initial">Initial</option></select></label>
+        </div>
+        <div class="inspection-body">
+          <div><h3>Evaluation</h3><dl id="metrics"></dl><p id="steps"></p></div>
+          <div><h3>Visual grammar</h3><ul id="grammar"></ul><p id="relationships"></p></div>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>
