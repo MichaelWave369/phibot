@@ -50,7 +50,7 @@ For each brief the corpus emits a procedural reference and one seeded, intention
 
 ## Foundry contract reservations
 
-The artifact protocol uses `phibot.foundry.proposal.v1`. Specialized intent/artifact identifiers are reserved at the interoperability boundary. ΦDesigner is the implemented specialist.
+The artifact protocol uses `phibot.foundry.proposal.v1`. Specialized intent/artifact identifiers are reserved at the interoperability boundary. First Canvas implemented ΦDesigner. The [specialist follow-up](SPECIALISTS.md) implements the eight additional contracts.
 
 | Specialist | Structured intent | Proposed domain artifact |
 | --- | --- | --- |

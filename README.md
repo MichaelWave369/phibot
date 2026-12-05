@@ -6,7 +6,7 @@ The Rung 0-7 architecture is complete. Current work is target-machine field qual
 
 ## PhiBot Model Foundry
 
-[Operation First Canvas](model-foundry/README.md) introduces ΦDesigner, a standalone, locally trained model for structured design briefs and editable design proposals.
+[Operation First Canvas](model-foundry/README.md) introduces ΦDesigner, a standalone, locally trained model for structured design briefs and editable design proposals. The [Foundry specialist suite](model-foundry/SPECIALISTS.md) adds eight independently trained local models for other domains.
 
 ## PHIBOT-43: Exact-commit GitHub CI evidence, never merge permission
 
