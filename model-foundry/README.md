@@ -2,6 +2,8 @@
 
 ΦDesigner 0.1.0 is a local, train-from-scratch design model. It takes a structured brief and returns an editable PhiDesign IR proposal. Python builds the corpus, trains both networks and hosts the CLI and Observatory. The optional Rust backend runs the trained networks natively from the same fingerprinted checkpoint.
 
+[Run the other eight Foundry specialists](SPECIALISTS.md) for spatial plans, scores, circuits, timelines, meshes, code patches, study plans and schedules.
+
 ## Run First Canvas
 
 From this directory, use Python 3.12 and install the pinned NumPy dependency. The training command creates an exclusive run directory. The downloadable bundle already contains the run under `runs/first-canvas`; choose a fresh path like `runs/replay` when retraining.

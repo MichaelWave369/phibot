@@ -1,0 +1,1 @@
+{"schema":"phiorchestrator.objective.v1","workers":2,"tasks":[{"id":"A","duration":5,"depends_on":[]},{"id":"B","duration":9,"depends_on":[]},{"id":"C","duration":4,"depends_on":["A"]},{"id":"D","duration":11,"depends_on":["A"]},{"id":"E","duration":5,"depends_on":["B","C"]}]}

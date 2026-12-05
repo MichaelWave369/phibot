@@ -30,3 +30,7 @@ jobs:
       - run: cargo build --locked --release --manifest-path native/Cargo.toml
       - run: python -m phidesigner.train --out runs/first-canvas
       - run: python -m phidesigner --native native/target/release/phidesigner-native parity
+      - run: python -m specialists.train all --out runs/foundry-second-wave
+      - run: python -m specialists evaluate all
+      - run: python -m specialists --native native/target/release/phidesigner-native parity all
+      - run: python -m specialists.demo --native native/target/release/phidesigner-native --out runs/native-demo
