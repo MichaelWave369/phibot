@@ -1,0 +1,11 @@
+{
+  "schema": "phidesign.train.v1",
+  "seed": 369,
+  "train_families": 540,
+  "validation_families": 90,
+  "test_families": 90,
+  "design_epochs": 45,
+  "critic_epochs": 30,
+  "batch": 192,
+  "learning_rate": 0.003
+}
